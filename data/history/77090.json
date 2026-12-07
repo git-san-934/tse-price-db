@@ -1,35 +1,5 @@
 [
  {
-  "date": "2026-05-19",
-  "open": 72.0,
-  "high": 77.0,
-  "low": 72.0,
-  "close": 76.0,
-  "volume": 64000,
-  "ma25": null,
-  "ma75": null
- },
- {
-  "date": "2026-05-20",
-  "open": 77.0,
-  "high": 77.0,
-  "low": 71.0,
-  "close": 72.0,
-  "volume": 45400,
-  "ma25": null,
-  "ma75": null
- },
- {
-  "date": "2026-05-21",
-  "open": 75.0,
-  "high": 81.0,
-  "low": 72.0,
-  "close": 74.0,
-  "volume": 180200,
-  "ma25": null,
-  "ma75": null
- },
- {
   "date": "2026-05-22",
   "open": 73.0,
   "high": 74.0,
