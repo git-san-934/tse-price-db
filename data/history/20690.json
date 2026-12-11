@@ -108,5 +108,15 @@
   "volume": 1,
   "ma25": null,
   "ma75": null
+ },
+ {
+  "date": "2026-12-10",
+  "open": 25240.0,
+  "high": 25240.0,
+  "low": 25240.0,
+  "close": 25240.0,
+  "volume": 1,
+  "ma25": null,
+  "ma75": null
  }
 ]
