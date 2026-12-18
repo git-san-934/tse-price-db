@@ -43,6 +43,7 @@ import time
 import pandas as pd
 import yfinance as yf
 
+from backfill_from_sbi import backfill_from_sbi
 from db_common import (
     DB_PATH,
     WEEKLY_DB_PATH,
@@ -211,8 +212,13 @@ def main() -> None:
     ensure_schema(conn)
 
     sync_prices(conn)
+    # yfinanceで更新されなかった銘柄を、SBIスクリーナーの株価(始値=高値=安値=終値)で補完する
+    sbi_filled = backfill_from_sbi(conn)
     prune_old_prices(conn)
-    export_json(conn, source="Yahoo Finance (yfinance)")
+    source = "Yahoo Finance (yfinance)"
+    if sbi_filled:
+        source += " + SBIスクリーナー補完"
+    export_json(conn, source=source)
 
     codes = [r[0] for r in conn.execute("SELECT code FROM stocks ORDER BY code")]
     conn.close()

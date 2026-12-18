@@ -29,6 +29,10 @@ https://git-san-934.github.io/tse-price-db/
   (全銘柄×2年分だと約227MBになり上限を超えるため)。
 - あわせて、5年分チャート表示用に週次(終値・出来高のみ)の株価を`data/prices_weekly.db`
   (別ファイル)に取得・蓄積します。週次×終値のみなのでファイルサイズは軽く抑えられます。
+- yfinanceで直近の日足が返ってこなかった銘柄は、[SBIスクリーナー](https://git-san-934.github.io/portal/sbi-screener/)
+  (portalリポジトリ)のその日の株価で補完します(`scripts/backfill_from_sbi.py`)。スクリーナーには株価が
+  1つしか無いため、始値・高値・安値・終値はすべて同じ値、出来高は売買代金÷株価の概算です。
+  後日yfinanceがその日の日足を返せば、本物の値に自動で置き換わります。
 - 同時に、Webページ用の軽い `data/latest.json`(全銘柄の最新値)と、銘柄クリック時にだけ取得する
   `data/history/<code>.json`(直近120営業日)・`data/history_weekly/<code>.json`(直近5年・週次)を
   書き出し、コミット・pushします。
