@@ -118,5 +118,45 @@
   "volume": 2700,
   "ma25": null,
   "ma75": null
+ },
+ {
+  "date": "2026-12-14",
+  "open": 727.0,
+  "high": 727.0,
+  "low": 727.0,
+  "close": 727.0,
+  "volume": 700,
+  "ma25": null,
+  "ma75": null
+ },
+ {
+  "date": "2026-12-15",
+  "open": 736.0,
+  "high": 736.0,
+  "low": 736.0,
+  "close": 736.0,
+  "volume": 101,
+  "ma25": null,
+  "ma75": null
+ },
+ {
+  "date": "2026-12-16",
+  "open": 735.0,
+  "high": 735.0,
+  "low": 735.0,
+  "close": 735.0,
+  "volume": 399,
+  "ma25": null,
+  "ma75": null
+ },
+ {
+  "date": "2026-12-17",
+  "open": 744.0,
+  "high": 744.0,
+  "low": 744.0,
+  "close": 744.0,
+  "volume": 1003,
+  "ma25": null,
+  "ma75": null
  }
 ]
